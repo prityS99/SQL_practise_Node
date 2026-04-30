@@ -1,0 +1,181 @@
+{
+  "info": {
+    "_postman_id": "c6eaf3f4-90ef-42e3-a335-e0b30c0d375f",
+    "name": "MySQl",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "51335467",
+    "_collection_link": "https://go.postman.co/collection/51335467-c6eaf3f4-90ef-42e3-a335-e0b30c0d375f?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "create product",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzc3NTQyNTQ4LCJleHAiOjE3NzgxNDczNDh9.502F1kunNUwvVBZnPxyCmJMF_Q2HtQ1UV5g4LuhevMw",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n\"name\": \"Realme - ear buds \",\r\n\"price\": \"2515\",\r\n\"description\": \"Good quality \"\r\n\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3004/product/create",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3004",
+          "path": [
+            "product",
+            "create"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "update - product",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n\"name\": \"Prestige Induction\",\r\n\"price\": \"2175\",\r\n\"description\": \"Good quality \"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3004/update/4",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3004",
+          "path": [
+            "update",
+            "4"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "get - product",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n\"name\": \"Android phone\",\r\n\"price\": \"25634\",\r\n\"description\": \"A good quality\"\r\n\r\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3004/product",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3004",
+          "path": [
+            "product"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "delete",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n\"name\": \"Prestige Induction\",\r\n\"price\": \"2175\",\r\n\"description\": \"Good quality \"\r\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3004/delete/5",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3004",
+          "path": [
+            "delete",
+            "5"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "login",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n\"email\": \"user@yopmail\",\r\n\"password\": \"Prity#123\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3004/login",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3004",
+          "path": [
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "signup",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n\"name\": \"Prity S\",\r\n\"email\": \"user@yopmail\",\r\n\"password\": \"Prity#123\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3004/signup",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3004",
+          "path": [
+            "signup"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
